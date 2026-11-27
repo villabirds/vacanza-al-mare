@@ -1,0 +1,159 @@
+{
+  "build_manifest": {
+    "direction": {
+      "path": "/app/design/direction.html",
+      "app_type": "travel-hospitality",
+      "ambition": "A3",
+      "mode": "light",
+      "rail": "booking",
+      "spine": "HERO-PROOF-HOUSE-GARDEN-AMENITIES-PRICES-BOOK",
+      "name": "Ventomare Prenota Diretto",
+      "tone": "practical",
+      "axes": {
+        "layout": "grid-dense",
+        "hero": "interactive-panel",
+        "tone_register": "friendly-direct",
+        "proof": "honest-empty",
+        "motion": "interactive-reveal",
+        "colour": "linen-white+lawn-green",
+        "type_pairing": "sans-display+sans-body"
+      }
+    },
+    "tone_tokens": {
+      "typography": {
+        "body": "\"Avenir Next\", \"Helvetica Neue\", \"Segoe UI\", Arial, sans-serif",
+        "display": "\"Helvetica Neue\", \"Arial Black\", \"Segoe UI Black\", sans-serif"
+      },
+      "colors": {
+        "background": "#fbf7f1",
+        "ink": "#1f2a22",
+        "primary_green": "#2f5d3a",
+        "accent_orange": "#d9582b",
+        "light_green": "#cfe3c8",
+        "sand_orange": "#f3e3cf",
+        "soft_red": "#f0a17e",
+        "light_blue": "#d6e6ec",
+        "gradient_blue1": "#eef2f6",
+        "gradient_blue2": "#9fb4c8",
+        "gradient_yellow1": "#fbf0d8",
+        "gradient_yellow2": "#e6b25a",
+        "gradient_teal1": "#e6f0f2",
+        "gradient_teal2": "#7fb3bd",
+        "gradient_green1": "#d8ecd2",
+        "gradient_green2": "#5f9a52"
+      },
+      "border_radius": "rounded-3xl, rounded-2xl, rounded-xl",
+      "spacing": "p-8, p-12, py-24, md:py-36",
+      "shadows": "shadow-2xl"
+    },
+    "conversion_wiring": {
+      "primary_action": "booking",
+      "locations": {
+        "hero_panel": "Date selection form with check-in, check-out, and guests. Submitting verifies availability and leads to online payment via Stripe.",
+        "header": "Prenota button anchors to the #prenota section or triggers the date form.",
+        "prenota_section": "Buttons for 'Verifica disponibilità' (anchors to form), 'WhatsApp' (wa.me link), 'Chiama' (tel: link), 'Email' (mailto: link)."
+      }
+    },
+    "content_slots": [
+      {
+        "slot": "name",
+        "text": "Ventomare",
+        "source": "placeholder"
+      },
+      {
+        "slot": "differentiator",
+        "text": "Casa curata e pulita, giardino con erba vera, spiaggia a due passi.",
+        "source": "answer"
+      },
+      {
+        "slot": "price-from",
+        "text": "€95",
+        "source": "placeholder"
+      },
+      {
+        "slot": "differentiator-garden",
+        "text": "Grande giardino con erba vera: spazio per giocare, allenarsi, cenare all'aperto.",
+        "source": "answer"
+      },
+      {
+        "slot": "crib",
+        "text": "È possibile fornire una culla in camera da letto.",
+        "source": "answer"
+      },
+      {
+        "slot": "pets",
+        "text": "Ammessi cani di piccola taglia dopo averli segnalati.",
+        "source": "answer"
+      },
+      {
+        "slot": "parking",
+        "text": "Ampio parcheggio esterno non a pagamento.",
+        "source": "answer"
+      },
+      {
+        "slot": "sport",
+        "text": "Sbarre, parallele, anelli; alcuni pesi.",
+        "source": "answer"
+      },
+      {
+        "slot": "testimonials",
+        "text": "Le recensioni dei nostri ospiti saranno pubblicate qui.",
+        "source": "placeholder"
+      },
+      {
+        "slot": "availability",
+        "text": "In qualsiasi momento della giornata.",
+        "source": "answer"
+      },
+      {
+        "slot": "checkin",
+        "text": "Arrivo dalle 16:00, partenza entro le 10:00.",
+        "source": "placeholder"
+      }
+    ],
+    "fabrication_guardrails": [
+      "Do NOT add statistics.",
+      "Do NOT add ratings or review counts.",
+      "Do NOT add awards or certifications.",
+      "Do NOT add founding or copyright years.",
+      "Do NOT add press mentions.",
+      "Do NOT add named clients.",
+      "Do NOT add testimonials beyond the existing honest empty state placeholder."
+    ],
+    "locale": {
+      "language": "it",
+      "currency": "€",
+      "formatting": "European (e.g. 1.260)"
+    }
+  },
+  "image_urls": [
+    {
+      "category": "casa-1: soggiorno luminoso aperto sul giardino",
+      "url": "https://images.unsplash.com/photo-1758448756084-c44d73014c07?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwzfHxicmlnaHQlMjBsaXZpbmclMjByb29tJTIwZ2FyZGVufGVufDB8fHx8MTc5NTY3ODY4MXww&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "casa-2: camera matrimoniale con culla",
+      "url": "https://images.unsplash.com/photo-1600493505500-afac3fc363e6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHxiZWRyb29tJTIwY3JpYnxlbnwwfHx8fDE3OTU2Nzg2ODF8MA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "casa-3: cucina attrezzata con moka sul fornello",
+      "url": "https://images.unsplash.com/photo-1638129284529-bed6d6f588e7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwyfHxraXRjaGVuJTIwZXNwcmVzc28lMjBtYWtlcnxlbnwwfHx8fDE3OTU2Nzg2ODF8MA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "casa-4: bagno pulito con asciugamani piegati",
+      "url": "https://images.unsplash.com/photo-1760722974657-f64bce2f9cc5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwxfHxjbGVhbiUyMGJhdGhyb29tJTIwZm9sZGVkJTIwdG93ZWxzfGVufDB8fHx8MTc5NTY3ODY4MXww&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "casa-5: grande giardino con erba vera e ombrellone",
+      "url": "https://images.unsplash.com/photo-1786654026603-54c654c05c18?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwzfHxnYXJkZW4lMjBwYXRpbyUyMHVtYnJlbGxhfGVufDB8fHx8MTc5NTY3ODY4N3ww&ixlib=rb-4.1.0&q=85"
+    }
+  ],
+  "instructions_to_main_agent": "/app/design/direction.html is the visual source of truth. These guidelines transcribe it and add real images. On any conflict, the direction file wins. Replace SVG art placeholders with the curated images. Wire the booking form to the Stripe payment flow.",
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "Do not add universal transitions (e.g. transition: all). Add transitions to specific properties.",
+    "Do not center align the root .App container.",
+    "Do not use generic emoji for icons.",
+    "Implement the animations present in the direction.html file.",
+    "All interactive elements MUST include data-testid attribute."
+  ]
+}

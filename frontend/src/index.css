@@ -19,31 +19,31 @@ code {
 
 @layer base {
     :root {
-        --background: 0 0% 100%;
-        --foreground: 0 0% 3.9%;
+        --background: 36 60% 96.5%;
+        --foreground: 137 15% 14%;
         --card: 0 0% 100%;
         --card-foreground: 0 0% 3.9%;
         --popover: 0 0% 100%;
         --popover-foreground: 0 0% 3.9%;
-        --primary: 0 0% 9%;
-        --primary-foreground: 0 0% 98%;
+        --primary: 135 33% 27%;
+        --primary-foreground: 36 60% 96.5%;
         --secondary: 0 0% 96.1%;
         --secondary-foreground: 0 0% 9%;
         --muted: 0 0% 96.1%;
         --muted-foreground: 0 0% 45.1%;
-        --accent: 0 0% 96.1%;
-        --accent-foreground: 0 0% 9%;
+        --accent: 106 33% 84%;
+        --accent-foreground: 137 15% 14%;
         --destructive: 0 84.2% 60.2%;
         --destructive-foreground: 0 0% 98%;
         --border: 0 0% 89.8%;
         --input: 0 0% 89.8%;
-        --ring: 0 0% 3.9%;
+        --ring: 135 33% 27%;
         --chart-1: 12 76% 61%;
         --chart-2: 173 58% 39%;
         --chart-3: 197 37% 24%;
         --chart-4: 43 74% 66%;
         --chart-5: 27 87% 67%;
-        --radius: 0.5rem;
+        --radius: 0.9rem;
     }
     .dark {
         --background: 0 0% 3.9%;
@@ -113,3 +113,34 @@ code {
         border-bottom-color: inherit;
     }
 }
+
+@layer base {
+  body { font-family: 'Figtree', "Avenir Next", "Helvetica Neue", Arial, sans-serif; background:#fbf7f1; color:#1f2a22; }
+  html { scroll-behavior: smooth; }
+  ::selection { background:#cfe3c8; color:#1f2a22; }
+}
+@layer components {
+  .disp { font-family:'Archivo',"Helvetica Neue","Arial Black",sans-serif; font-weight:900; letter-spacing:-0.035em; line-height:.92; text-wrap:balance; }
+  .lbl { font-size:12px; letter-spacing:.14em; text-transform:uppercase; }
+  .tab { font-variant-numeric: tabular-nums; }
+  .h2-size { font-size: clamp(36px,5vw,80px); }
+  .ln { display:block; overflow:hidden; }
+  .ln > span { display:block; animation: d3-up .9s cubic-bezier(.2,.7,0,1) both; }
+  .ln:nth-child(1) > span { animation-delay:.15s } .ln:nth-child(2) > span { animation-delay:.27s } .ln:nth-child(3) > span { animation-delay:.39s }
+  .fade { animation: d3-fade .8s cubic-bezier(.2,.7,0,1) both; }
+  .f1{animation-delay:.7s}.f2{animation-delay:.9s}.f3{animation-delay:.98s}.f4{animation-delay:1.06s}
+  .gr { animation: d3-gr 1.2s cubic-bezier(.2,.7,0,1) both; }
+  .tilt { transform: perspective(1200px) rotateY(-8deg) rotateX(4deg); transition: transform .5s cubic-bezier(.2,.7,0,1); }
+  .tilt:hover, .tilt:focus-within { transform: perspective(1200px) rotateY(0) rotateX(0); }
+  .float { animation: d3-float 16s ease-in-out infinite alternate; }
+  .mq { display:flex; width:max-content; animation: d3-mq 44s 1.2s linear infinite; }
+  .reveal { opacity:0; transform: translateY(24px); transition: opacity .8s cubic-bezier(.2,.7,0,1), transform .8s cubic-bezier(.2,.7,0,1); }
+  .reveal.in { opacity:1; transform:none; }
+}
+@keyframes d3-up { from { transform: translateY(110%); } }
+@keyframes d3-fade { from { opacity:0; transform: translateY(12px); } }
+@keyframes d3-gr { from { transform: scale(1.08); opacity:0; } }
+@keyframes d3-float { to { transform: translateY(-14px) rotate(-1deg); } }
+@keyframes d3-mq { to { transform: translateX(-50%); } }
+@media (max-width: 1023px) { .tilt { transform:none; } .float { animation:none; } }
+@media (prefers-reduced-motion: reduce) { *, .ln > span { animation: none !important; } .reveal { opacity:1; transform:none; } }

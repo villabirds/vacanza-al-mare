@@ -14,7 +14,19 @@ module.exports = {
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)'
       },
+      fontFamily: {
+        display: ['Archivo', '"Helvetica Neue"', 'Arial Black', 'sans-serif'],
+        body: ['Figtree', '"Avenir Next"', '"Helvetica Neue"', 'Arial', 'sans-serif'],
+      },
       colors: {
+        linen: '#fbf7f1',
+        ink: '#1f2a22',
+        lawn: '#2f5d3a',
+        coral: '#d9582b',
+        sage: '#cfe3c8',
+        sand: '#f3e3cf',
+        salmon: '#f0a17e',
+        mist: '#d6e6ec',
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {
