@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight, Expand } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
-import { GALLERY, IMAGES } from "@/lib/site";
+import { GALLERY, IMAGES, SITE } from "@/lib/site";
 import { Reveal } from "@/components/site/Reveal";
 
 const Lightbox = ({ index, setIndex }) => {
@@ -44,7 +44,10 @@ export const House = () => {
       <div className="max-w-7xl mx-auto px-6">
         <Reveal className="flex flex-wrap items-end justify-between gap-6 mb-12">
           <h2 className="disp h2-size">Dentro la casa</h2>
-          <p className="max-w-sm leading-relaxed">Spazi funzionali, pensati per famiglie e coppie. Tocca una foto per ingrandirla.</p>
+          <div className="max-w-sm leading-relaxed">
+            <p>Spazi funzionali, pensati per famiglie e coppie: fino a sei persone. Tocca una foto per ingrandirla.</p>
+            <p className="mt-2 text-sm font-semibold text-lawn tab" data-testid="house-cin">Locazione turistica · CIN {SITE.cin}</p>
+          </div>
         </Reveal>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
           {GALLERY.map((g, i) => (
@@ -85,6 +88,15 @@ export const Sea = () => (
         <p className="lbl text-lawn font-bold mb-4">Costa Rei · Sardegna</p>
         <h2 className="disp h2-size">Il mare di Costa Rei, a piedi.</h2>
         <p className="mt-8 text-lg leading-relaxed">A due passi dalla spiaggia: si va al mare a piedi, senza prendere l'auto.</p>
+        <div className="mt-8 rounded-3xl bg-linen p-6" data-testid="sea-position">
+          <p className="disp text-2xl">Zona centrale ma silenziosa e riservata.</p>
+          <p className="mt-3 leading-relaxed">A circa 300 metri dalla casa ci sono:</p>
+          <ul className="mt-3 flex flex-wrap gap-2 text-sm font-semibold">
+            {["bar", "ristoranti", "negozi", "bancomat", "chiesa", "farmacia", "pizzerie", "gelaterie"].map((t) => (
+              <li key={t} className="rounded-full bg-mist px-3 py-1">{t}</li>
+            ))}
+          </ul>
+        </div>
       </Reveal>
       <div className="lg:col-span-7 grid grid-cols-2 gap-4">
         <img src={IMAGES.spiaggia} alt="La spiaggia di Costa Rei" loading="lazy" className="w-full aspect-[3/4] object-cover rounded-3xl" data-testid="sea-photo-beach" />

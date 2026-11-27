@@ -1,8 +1,8 @@
 import { Reveal } from "@/components/site/Reveal";
 
 const STEPS = [
-  ["Scegli le date", <><rect key="a" x="6" y="10" width="48" height="42" rx="6" fill="none" stroke="#1f2a22" strokeWidth="3" /><rect key="b" x="14" y="24" width="10" height="10" fill="#d9582b" /></>],
-  ["Ti rispondiamo", <path d="M8 12h44v28H24l-12 10V40H8z" fill="none" stroke="#1f2a22" strokeWidth="3" />],
+  ["Date e persone", <><rect key="a" x="6" y="10" width="48" height="42" rx="6" fill="none" stroke="#1f2a22" strokeWidth="3" /><rect key="b" x="14" y="24" width="10" height="10" fill="#d9582b" /></>],
+  ["Ricevi il preventivo", <path d="M8 12h44v28H24l-12 10V40H8z" fill="none" stroke="#1f2a22" strokeWidth="3" />],
   ["Confermi con noi", <><rect key="a" x="6" y="16" width="48" height="30" rx="4" fill="#2f5d3a" /><rect key="b" x="6" y="22" width="48" height="6" fill="#1f2a22" /></>],
   ["Al mare a piedi", <><path key="a" d="M4 44c8-6 14 6 22 0s14 6 22 0 8-2 8-2" fill="none" stroke="#d9582b" strokeWidth="4" /><circle key="b" cx="40" cy="18" r="9" fill="#e6b25a" /></>],
 ];

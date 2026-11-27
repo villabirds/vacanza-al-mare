@@ -4,7 +4,7 @@ export const Logo = ({ className = "h-12 w-12" }) => (
   <img src={LOGO} alt={`Logo ${SITE.name} Costa Rei`} className={`${className} rounded-full`} />
 );
 
-const LINKS = [["#casa", "Casa"], ["#mare", "Mare"], ["#servizi", "Servizi"], ["#tariffe", "Tariffe"], ["#faq", "FAQ"]];
+const LINKS = [["#casa", "Casa"], ["#dotazioni", "Dotazioni"], ["#incluso", "Incluso"], ["#spiagge", "Spiagge"], ["#faq", "FAQ"]];
 
 export const Nav = () => (
   <nav className="sticky top-0 z-40 bg-linen/90 backdrop-blur-md text-ink border-b border-ink/10" data-testid="main-nav">
@@ -22,7 +22,7 @@ export const Nav = () => (
         ))}
       </div>
       <a href="#top" className="rounded-xl bg-coral text-ink px-5 py-2 text-sm font-bold hover:bg-ink hover:text-linen transition-colors" data-testid="nav-prenota-button">
-        Richiedi
+        Preventivo
       </a>
     </div>
   </nav>

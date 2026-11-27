@@ -1,6 +1,6 @@
 import { BookingPanel } from "@/components/site/BookingPanel";
 
-const MARQUEE = ["Costa Rei, Sardegna", "Spiaggia a due passi", "Erba vera", "Ospiti che tornano ogni estate", "Parcheggio gratuito"];
+const MARQUEE = ["Costa Rei, Sardegna", "Spiaggia a due passi", "Erba vera", "Tutto compreso", "Bambini fino a 10 anni gratis", "Ospiti che tornano ogni estate", "Parcheggio gratuito"];
 
 export const Hero = () => (
   <header id="top" className="relative overflow-hidden min-h-[92svh] bg-linen text-ink flex items-center" data-testid="hero-section">
@@ -13,7 +13,7 @@ export const Hero = () => (
           <span className="ln"><span className="text-lawn">a piedi.</span></span>
         </h1>
         <p className="fade f1 mt-8 max-w-lg text-lg leading-relaxed" data-testid="hero-differentiator">
-          Casa curata e pulita, giardino con erba vera, spiaggia a due passi.
+          Casa curata e pulita, giardino con erba vera, spiaggia a due passi. Tutto compreso nel prezzo, tranne la tassa di soggiorno.
         </p>
       </div>
       <div className="lg:col-span-5 relative">

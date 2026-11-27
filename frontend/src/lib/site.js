@@ -1,4 +1,4 @@
-// Dati di Villa Birds. I valori marcati PLACEHOLDER vanno sostituiti con quelli reali.
+// Dati di Villa Birds.
 export const SITE = {
   name: "Villa Birds",
   location: "Costa Rei, Sardegna",
@@ -6,7 +6,7 @@ export const SITE = {
   phoneDisplay: "340 871 6889",
   phoneHref: "tel:+393408716889",
   whatsapp: "393408716889",
-  email: "info@esempio.it", // PLACEHOLDER: email reale da inserire
+  email: "villabirdscostarei@gmail.com",
 };
 
 export const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
@@ -14,7 +14,7 @@ export const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 export const whatsappLink = (text = "Ciao! Vorrei informazioni su Villa Birds a Costa Rei.") =>
   `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
 
-export const mailLink = `mailto:${SITE.email}?subject=${encodeURIComponent("Richiesta disponibilità Villa Birds")}`;
+export const mailLink = `mailto:${SITE.email}?subject=${encodeURIComponent("Richiesta preventivo Villa Birds")}`;
 
 export const euro = (n) =>
   new Intl.NumberFormat("it-IT", { style: "currency", currency: "EUR", maximumFractionDigits: n % 1 ? 2 : 0 }).format(n);
@@ -22,7 +22,6 @@ export const euro = (n) =>
 const img = (n) => `/images/${n}.jpg`;
 
 export const LOGO = "/images/logo-villa-birds-sm.png";
-export const LOGO_CIN = "/images/logo-villa-birds-cin-sm.png";
 
 export const IMAGES = {
   giardino: img("giardino-prato"),

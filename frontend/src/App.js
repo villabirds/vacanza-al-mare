@@ -5,7 +5,9 @@ import { Nav } from "@/components/site/Nav";
 import { Hero, Marquee } from "@/components/site/Hero";
 import { House, Garden, Sea, PhotoBand } from "@/components/site/House";
 import { Services } from "@/components/site/Services";
-import { Tariffs } from "@/components/site/Tariffs";
+import { Included } from "@/components/site/Included";
+import { Amenities } from "@/components/site/Amenities";
+import { Beaches } from "@/components/site/Beaches";
 import { Steps, Reviews } from "@/components/site/Steps";
 import { Faq, ContactCta, Footer, WhatsAppFloat } from "@/components/site/Faq";
 
@@ -18,8 +20,10 @@ const Home = () => (
     <House />
     <Garden />
     <Sea />
+    <Beaches />
     <Services />
-    <Tariffs />
+    <Amenities />
+    <Included />
     <Steps />
     <Reviews />
     <Faq />

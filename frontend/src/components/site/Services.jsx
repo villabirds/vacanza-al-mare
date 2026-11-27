@@ -7,7 +7,7 @@ const Park = () => (<svg viewBox="0 0 48 48" className="h-16 w-16" aria-hidden="
 const Sport = () => (<svg viewBox="0 0 48 48" className="h-16 w-16" aria-hidden="true"><path d="M6 10h36M14 10v30M34 10v30" stroke="#f0a17e" strokeWidth="4" /><circle cx="20" cy="24" r="5" fill="none" stroke="#fbf7f1" strokeWidth="3" /><circle cx="28" cy="24" r="5" fill="none" stroke="#fbf7f1" strokeWidth="3" /></svg>);
 
 const ITEMS = [
-  ["culla", Crib, "Culla", "È possibile fornire una culla in camera da letto.", "bg-sand text-ink"],
+  ["culla", Crib, "Culla", "Culla su richiesta in camera matrimoniale, seggioloni e seggiolini per l'auto.", "bg-sand text-ink"],
   ["cani", Paw, "Cani piccoli", "Ammessi cani di piccola taglia dopo averli segnalati.", "bg-sage text-ink"],
   ["parcheggio", Park, "Parcheggio", "Ampio parcheggio esterno non a pagamento.", "bg-mist text-ink"],
   ["sport", Sport, "Sport", "Sbarre, parallele, anelli; alcuni pesi.", "bg-ink text-linen"],
