@@ -31,6 +31,9 @@
 - Language switcher (top nav, SVG flags) IT/EN/DE/ES/FR; dictionaries in frontend/src/i18n/{it,en,de,es,fr}.js (Italian = source text), LangProvider in i18n/index.js (localStorage + browser-language default, html lang, page title, date-fns calendar locale)
 - All sections, gallery captions, form, toasts, WhatsApp prefilled texts translated; booking stores `lang`, owner email shows "Lingua del sito" (email to owner stays Italian)
 
+## Update 2026-11 (round 5)
+- Request form: one age select (0–17, "meno di 1 anno") per child, required when "con bambini"; stored as `children_ages`; shown in owner email ("Bambini: Sì, 2 (età: 3 anni, 12 anni)") and in the prefilled WhatsApp text, in all 5 languages
+
 ## Placeholders still needed
 - Check-in/out hours, guest reviews
 

@@ -5,7 +5,7 @@ import uuid
 from contextlib import suppress
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from typing import Literal
+from typing import Annotated, Literal
 
 from dotenv import load_dotenv
 from fastapi import APIRouter, BackgroundTasks, FastAPI, HTTPException
@@ -77,6 +77,7 @@ class BookingCreate(AvailabilityRequest):
     phone: str = Field(min_length=5, max_length=40)
     with_children: bool = False
     children_count: int = Field(0, ge=0, le=MAX_GUESTS)
+    children_ages: list[Annotated[int, Field(ge=0, le=17)]] = Field(default_factory=list, max_length=MAX_GUESTS)
     with_dogs: bool = False
     message: str = Field("", max_length=2000)
     lang: Literal["it", "en", "de", "es", "fr"] = "it"
@@ -90,6 +91,7 @@ class Booking(BaseModel):
     guests: int
     with_children: bool
     children_count: int
+    children_ages: list[int] = []
     with_dogs: bool
     name: str
     email: str
@@ -120,12 +122,15 @@ async def check_availability(req: AvailabilityRequest):
 @api.post("/bookings")
 async def create_booking(req: BookingCreate, background: BackgroundTasks):
     nights = validate_dates(req.check_in, req.check_out)
+    if req.with_children and len(req.children_ages) != req.children_count:
+        raise HTTPException(400, "Indicare l'età di ogni bambino.")
     if not await is_available(req.check_in, req.check_out):
         raise HTTPException(409, "Le date scelte non sono più disponibili.")
     booking = Booking(
         check_in=req.check_in.isoformat(), check_out=req.check_out.isoformat(), nights=nights,
         guests=req.guests, with_children=req.with_children,
-        children_count=req.children_count if req.with_children else 0, with_dogs=req.with_dogs,
+        children_count=req.children_count if req.with_children else 0,
+        children_ages=req.children_ages if req.with_children else [], with_dogs=req.with_dogs,
         name=req.name, email=req.email, phone=req.phone, message=req.message, lang=req.lang,
     )
     await db.bookings.insert_one(booking.model_dump())

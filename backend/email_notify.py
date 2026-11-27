@@ -133,7 +133,9 @@ LANG_NAMES = {"it": "Italiano", "en": "Inglese", "de": "Tedesco", "es": "Spagnol
 
 
 def build_request_email(b: dict) -> tuple[str, str]:
-    children = f"Sì, {b['children_count']}" if b["with_children"] else "No"
+    ages = b.get("children_ages") or []
+    ages_txt = ", ".join("meno di 1 anno" if a == 0 else f"{a} {'anno' if a == 1 else 'anni'}" for a in ages)
+    children = f"Sì, {b['children_count']}" + (f" (età: {ages_txt})" if ages_txt else "") if b["with_children"] else "No"
     dogs = "Sì (piccola taglia)" if b["with_dogs"] else "No"
     period = f"{_fmt_date(b['check_in'])} → {_fmt_date(b['check_out'])}"
     subject = f"Nuova richiesta di preventivo: {period}, {b['guests']} persone"
