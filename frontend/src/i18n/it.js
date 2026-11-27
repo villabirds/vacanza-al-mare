@@ -1,7 +1,7 @@
 const it = {
   meta: { title: "Villa Birds · La tua villa al mare nel sud Sardegna – Costa Rei" },
   langName: "Italiano",
-  nav: { casa: "Casa", dotazioni: "Dotazioni", incluso: "Incluso", spiagge: "Spiagge", faq: "FAQ", cta: "Preventivo", tagline: "Costa Rei · Sardegna", language: "Lingua" },
+  nav: { casa: "Casa", dotazioni: "Dotazioni", incluso: "Incluso", spiagge: "Spiagge", recensioni: "Recensioni", faq: "FAQ", cta: "Preventivo", tagline: "Costa Rei · Sardegna", language: "Lingua" },
   hero: {
     eyebrow: "Villa Birds · Costa Rei, Sardegna",
     lines: ["La tua villa", "al mare nel", "sud Sardegna"],
@@ -117,7 +117,16 @@ const it = {
     cta: "Richiedi preventivo",
   },
   steps: { title: "Prenotare è semplice", items: ["Date e persone", "Ricevi il preventivo", "Confermi con noi", "Al mare a piedi"] },
-  reviews: { title: "Tornano ogni estate.", sub: "Ospiti che tornano ogni estate, ottime recensioni.", placeholder: "Le recensioni dei nostri ospiti saranno pubblicate qui." },
+  reviews: {
+    title: "Recensioni degli ospiti", sub: "Ospiti che tornano ogni estate, ottime recensioni.",
+    summaryLabel: "Valutazione complessiva", basedOn: (n) => `Media di ${n} recensioni`,
+    categories: { cleanliness: "Pulizia", comfort: "Comfort", location: "Posizione", facilities: "Servizi", staff: "Staff", value: "Rapporto qualità-prezzo" },
+    countries: { uk: "Regno Unito", de: "Germania", pl: "Polonia", it: "Italia" },
+    groups: { youngCouple: "Coppia giovane", traveller: "Viaggiatore", friends: "Gruppo di amici" },
+    translatedFrom: { en: "Tradotta dall'inglese", de: "Tradotta dal tedesco", it: "Tradotta dall'italiano" },
+    originalIn: { en: "Originale in inglese", de: "Originale in tedesco", it: "Originale in italiano" },
+    showOriginal: "Mostra originale", showTranslation: "Mostra traduzione",
+  },
   faq: {
     title: "Domande frequenti",
     items: [

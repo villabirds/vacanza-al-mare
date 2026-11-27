@@ -1,7 +1,7 @@
 const en = {
   meta: { title: "Villa Birds · Your seaside villa in southern Sardinia – Costa Rei" },
   langName: "English",
-  nav: { casa: "House", dotazioni: "Amenities", incluso: "Included", spiagge: "Beaches", faq: "FAQ", cta: "Get a quote", tagline: "Costa Rei · Sardinia", language: "Language" },
+  nav: { casa: "House", dotazioni: "Amenities", incluso: "Included", spiagge: "Beaches", recensioni: "Reviews", faq: "FAQ", cta: "Get a quote", tagline: "Costa Rei · Sardinia", language: "Language" },
   hero: {
     eyebrow: "Villa Birds · Costa Rei, Sardinia",
     lines: ["Your seaside villa", "in southern", "Sardinia"],
@@ -117,7 +117,16 @@ const en = {
     cta: "Request a quote",
   },
   steps: { title: "Booking is easy", items: ["Dates and guests", "Get your quote", "Confirm with us", "Walk to the sea"] },
-  reviews: { title: "They come back every summer.", sub: "Guests who come back every summer, excellent reviews.", placeholder: "Our guests' reviews will be published here." },
+  reviews: {
+    title: "Guest reviews", sub: "Guests who come back every summer, excellent reviews.",
+    summaryLabel: "Overall rating", basedOn: (n) => `Average of ${n} reviews`,
+    categories: { cleanliness: "Cleanliness", comfort: "Comfort", location: "Location", facilities: "Facilities", staff: "Staff", value: "Value for money" },
+    countries: { uk: "United Kingdom", de: "Germany", pl: "Poland", it: "Italy" },
+    groups: { youngCouple: "Young couple", traveller: "Traveller", friends: "Group of friends" },
+    translatedFrom: { en: "Translated from English", de: "Translated from German", it: "Translated from Italian" },
+    originalIn: { en: "Original in English", de: "Original in German", it: "Original in Italian" },
+    showOriginal: "Show original", showTranslation: "Show translation",
+  },
   faq: {
     title: "Frequently asked questions",
     items: [

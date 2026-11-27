@@ -39,8 +39,11 @@
 - "erba vera" → "Giardino con prato erboso" everywhere (all languages); big garden word "Prato."/Lawn./Rasen./Césped./Pelouse.
 - Added: veranda text "Veranda per consumare i pasti, luminosa e con la giusta privacy", motorbike indoor secure parking, stendino + vasca, smart TV also in bedroom (all languages)
 
+## Update 2026-11 (round 7) – Recensioni
+- Section "Recensioni degli ospiti" (#recensioni, nav link) with 4 real reviews from owner (frontend/src/lib/reviews.js: Andrea UK 09/2026, Ingo S. DE 06/2026, Adam PL, Gianfranco IT 08/2025), all 10/10, original text + faithful translations in 5 languages, "Mostra originale/traduzione" toggle; summary 10/10 with category scores computed only from provided scores; no platform named, no surnames
+
 ## Placeholders still needed
-- Check-in/out hours, guest reviews
+- Check-in/out hours
 
 ## Backlog
 - P0: private requests page; automatic WhatsApp alert (needs Twilio/Meta credentials)

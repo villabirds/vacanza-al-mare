@@ -6,7 +6,7 @@ export const Logo = ({ className = "h-12 w-12" }) => (
   <img src={LOGO} alt={`Logo ${SITE.name} Costa Rei`} className={`${className} rounded-full`} />
 );
 
-const LINKS = [["#casa", "casa"], ["#dotazioni", "dotazioni"], ["#incluso", "incluso"], ["#spiagge", "spiagge"], ["#faq", "faq"]];
+const LINKS = [["#casa", "casa"], ["#dotazioni", "dotazioni"], ["#incluso", "incluso"], ["#spiagge", "spiagge"], ["#recensioni", "recensioni"], ["#faq", "faq"]];
 
 export const Nav = () => {
   const { t } = useLang();

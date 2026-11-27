@@ -1,7 +1,7 @@
 const es = {
   meta: { title: "Villa Birds · Tu villa junto al mar en el sur de Cerdeña – Costa Rei" },
   langName: "Español",
-  nav: { casa: "Casa", dotazioni: "Equipamiento", incluso: "Incluido", spiagge: "Playas", faq: "FAQ", cta: "Presupuesto", tagline: "Costa Rei · Cerdeña", language: "Idioma" },
+  nav: { casa: "Casa", dotazioni: "Equipamiento", incluso: "Incluido", spiagge: "Playas", recensioni: "Opiniones", faq: "FAQ", cta: "Presupuesto", tagline: "Costa Rei · Cerdeña", language: "Idioma" },
   hero: {
     eyebrow: "Villa Birds · Costa Rei, Cerdeña",
     lines: ["Tu villa junto al mar", "en el sur", "de Cerdeña"],
@@ -117,7 +117,16 @@ const es = {
     cta: "Solicitar presupuesto",
   },
   steps: { title: "Reservar es fácil", items: ["Fechas y personas", "Recibe el presupuesto", "Confirma con nosotros", "Al mar a pie"] },
-  reviews: { title: "Vuelven cada verano.", sub: "Huéspedes que vuelven cada verano, excelentes reseñas.", placeholder: "Las reseñas de nuestros huéspedes se publicarán aquí." },
+  reviews: {
+    title: "Opiniones de los huéspedes", sub: "Huéspedes que vuelven cada verano, excelentes reseñas.",
+    summaryLabel: "Valoración global", basedOn: (n) => `Media de ${n} opiniones`,
+    categories: { cleanliness: "Limpieza", comfort: "Confort", location: "Ubicación", facilities: "Instalaciones", staff: "Personal", value: "Relación calidad-precio" },
+    countries: { uk: "Reino Unido", de: "Alemania", pl: "Polonia", it: "Italia" },
+    groups: { youngCouple: "Pareja joven", traveller: "Viajero", friends: "Grupo de amigos" },
+    translatedFrom: { en: "Traducida del inglés", de: "Traducida del alemán", it: "Traducida del italiano" },
+    originalIn: { en: "Original en inglés", de: "Original en alemán", it: "Original en italiano" },
+    showOriginal: "Ver original", showTranslation: "Ver traducción",
+  },
   faq: {
     title: "Preguntas frecuentes",
     items: [

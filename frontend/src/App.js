@@ -8,7 +8,8 @@ import { Services } from "@/components/site/Services";
 import { Included } from "@/components/site/Included";
 import { Amenities } from "@/components/site/Amenities";
 import { Beaches } from "@/components/site/Beaches";
-import { Steps, Reviews } from "@/components/site/Steps";
+import { Steps } from "@/components/site/Steps";
+import { Reviews } from "@/components/site/Reviews";
 import { Faq, ContactCta, Footer, WhatsAppFloat } from "@/components/site/Faq";
 import { LangProvider } from "@/i18n";
 

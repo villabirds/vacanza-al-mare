@@ -1,7 +1,7 @@
 const fr = {
   meta: { title: "Villa Birds · Votre villa en bord de mer dans le sud de la Sardaigne – Costa Rei" },
   langName: "Français",
-  nav: { casa: "Maison", dotazioni: "Équipements", incluso: "Inclus", spiagge: "Plages", faq: "FAQ", cta: "Devis", tagline: "Costa Rei · Sardaigne", language: "Langue" },
+  nav: { casa: "Maison", dotazioni: "Équipements", incluso: "Inclus", spiagge: "Plages", recensioni: "Avis", faq: "FAQ", cta: "Devis", tagline: "Costa Rei · Sardaigne", language: "Langue" },
   hero: {
     eyebrow: "Villa Birds · Costa Rei, Sardaigne",
     lines: ["Votre villa en bord de mer", "dans le sud", "de la Sardaigne"],
@@ -117,7 +117,16 @@ const fr = {
     cta: "Demander un devis",
   },
   steps: { title: "Réserver, c'est simple", items: ["Dates et personnes", "Recevez le devis", "Confirmez avec nous", "La mer à pied"] },
-  reviews: { title: "Ils reviennent chaque été.", sub: "Des hôtes qui reviennent chaque été, d'excellents avis.", placeholder: "Les avis de nos hôtes seront publiés ici." },
+  reviews: {
+    title: "Avis des hôtes", sub: "Des hôtes qui reviennent chaque été, d'excellents avis.",
+    summaryLabel: "Note globale", basedOn: (n) => `Moyenne de ${n} avis`,
+    categories: { cleanliness: "Propreté", comfort: "Confort", location: "Emplacement", facilities: "Équipements", staff: "Personnel", value: "Rapport qualité-prix" },
+    countries: { uk: "Royaume-Uni", de: "Allemagne", pl: "Pologne", it: "Italie" },
+    groups: { youngCouple: "Jeune couple", traveller: "Voyageur", friends: "Groupe d'amis" },
+    translatedFrom: { en: "Traduit de l'anglais", de: "Traduit de l'allemand", it: "Traduit de l'italien" },
+    originalIn: { en: "Original en anglais", de: "Original en allemand", it: "Original en italien" },
+    showOriginal: "Voir l'original", showTranslation: "Voir la traduction",
+  },
   faq: {
     title: "Questions fréquentes",
     items: [

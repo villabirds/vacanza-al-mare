@@ -27,21 +27,3 @@ export const Steps = () => {
   </section>
   );
 };
-
-export const Reviews = () => {
-  const { t } = useLang();
-  return (
-  <section id="recensioni" className="bg-ink text-linen py-24 md:py-36" data-testid="reviews-section">
-    <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-      <Reveal>
-        <h2 className="disp h2-size">{t.reviews.title}</h2>
-        <p className="mt-6 max-w-md leading-relaxed text-linen/80">{t.reviews.sub}</p>
-      </Reveal>
-      <Reveal delay={120} className="rounded-3xl border-2 border-dashed border-linen/40 p-12" data-testid="reviews-placeholder">
-        <p className="disp text-7xl text-salmon" aria-hidden="true">“ ”</p>
-        <p className="mt-6 text-lg leading-relaxed">{t.reviews.placeholder}</p>
-      </Reveal>
-    </div>
-  </section>
-  );
-};
