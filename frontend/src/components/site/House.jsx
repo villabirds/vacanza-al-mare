@@ -77,7 +77,7 @@ export const Garden = () => {
   <section id="giardino" className="bg-lawn text-linen py-24 md:py-36 overflow-hidden" data-testid="garden-section">
     <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center">
       <div className="md:col-span-7 min-w-0">
-        <p className="disp text-sage break-words" style={{ fontSize: "clamp(96px,13vw,230px)" }} aria-hidden="true">{t.garden.word}</p>
+        <p className="disp text-sage whitespace-nowrap" style={{ fontSize: "clamp(60px,8vw,140px)" }} aria-hidden="true">{t.garden.word}</p>
         <img src={IMAGES.esterno} alt={t.garden.alt} loading="lazy" className="mt-6 w-full aspect-[16/10] object-cover rounded-3xl" />
       </div>
       <Reveal className="md:col-span-5 min-w-0">

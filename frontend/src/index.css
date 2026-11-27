@@ -120,7 +120,7 @@ code {
   ::selection { background:#cfe3c8; color:#1f2a22; }
 }
 @layer components {
-  .disp { font-family:'Archivo',"Helvetica Neue","Arial Black",sans-serif; font-weight:900; letter-spacing:-0.035em; line-height:.92; text-wrap:balance; }
+  .disp { hyphens:auto; -webkit-hyphens:auto; font-family:'Archivo',"Helvetica Neue","Arial Black",sans-serif; font-weight:900; letter-spacing:-0.035em; line-height:.92; text-wrap:balance; }
   .lbl { font-size:12px; letter-spacing:.14em; text-transform:uppercase; }
   .tab { font-variant-numeric: tabular-nums; }
   .h2-size { font-size: clamp(36px,5vw,80px); }
