@@ -27,10 +27,14 @@
 - Owner email alert on every request: backend/email_notify.py (Emergent managed email, from_name "Villa Birds", to OWNER_EMAIL=villabirdscostarei@gmail.com), sent as BackgroundTask, never blocks the request; includes WhatsApp/email/call reply buttons
 - Automatic WhatsApp alert NOT built: needs external service (Twilio WhatsApp or Meta WhatsApp Cloud API). Guest-side "Invia su WhatsApp" button kept
 
+## Update 2026-11 (round 4) – Multilingua
+- Language switcher (top nav, SVG flags) IT/EN/DE/ES/FR; dictionaries in frontend/src/i18n/{it,en,de,es,fr}.js (Italian = source text), LangProvider in i18n/index.js (localStorage + browser-language default, html lang, page title, date-fns calendar locale)
+- All sections, gallery captions, form, toasts, WhatsApp prefilled texts translated; booking stores `lang`, owner email shows "Lingua del sito" (email to owner stays Italian)
+
 ## Placeholders still needed
 - Check-in/out hours, guest reviews
 
 ## Backlog
 - P0: private requests page; automatic WhatsApp alert (needs Twilio/Meta credentials)
-- P1: real reviews, English version, online payments (later, on request)
+- P1: real reviews, online payments (later, on request), confirmation email to guest in their language
 - P2: blocked-dates admin, availability sync with Booking/Airbnb calendars

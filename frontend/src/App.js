@@ -10,6 +10,7 @@ import { Amenities } from "@/components/site/Amenities";
 import { Beaches } from "@/components/site/Beaches";
 import { Steps, Reviews } from "@/components/site/Steps";
 import { Faq, ContactCta, Footer, WhatsAppFloat } from "@/components/site/Faq";
+import { LangProvider } from "@/i18n";
 
 const Home = () => (
   <div className="bg-linen text-ink">
@@ -36,11 +37,13 @@ const Home = () => (
 function App() {
   return (
     <div className="App">
+      <LangProvider>
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Home />} />
         </Routes>
       </BrowserRouter>
+      </LangProvider>
       <Toaster position="top-center" richColors />
     </div>
   );

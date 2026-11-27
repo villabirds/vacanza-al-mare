@@ -124,7 +124,7 @@ code {
   .lbl { font-size:12px; letter-spacing:.14em; text-transform:uppercase; }
   .tab { font-variant-numeric: tabular-nums; }
   .h2-size { font-size: clamp(36px,5vw,80px); }
-  .ln { display:block; overflow:hidden; }
+  .ln { display:block; overflow:hidden; padding-bottom:.1em; margin-bottom:-.1em; }
   .ln > span { display:block; animation: d3-up .9s cubic-bezier(.2,.7,0,1) both; }
   .ln:nth-child(1) > span { animation-delay:.15s } .ln:nth-child(2) > span { animation-delay:.27s } .ln:nth-child(3) > span { animation-delay:.39s }
   .fade { animation: d3-fade .8s cubic-bezier(.2,.7,0,1) both; }

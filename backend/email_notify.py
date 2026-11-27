@@ -129,6 +129,9 @@ def _wa_number(phone: str) -> str:
     return digits
 
 
+LANG_NAMES = {"it": "Italiano", "en": "Inglese", "de": "Tedesco", "es": "Spagnolo", "fr": "Francese"}
+
+
 def build_request_email(b: dict) -> tuple[str, str]:
     children = f"Sì, {b['children_count']}" if b["with_children"] else "No"
     dogs = "Sì (piccola taglia)" if b["with_dogs"] else "No"
@@ -143,6 +146,7 @@ def build_request_email(b: dict) -> tuple[str, str]:
         _row("Nome", escape(b["name"])),
         _row("Email", escape(b["email"])),
         _row("Telefono", escape(b["phone"])),
+        _row("Lingua del sito", escape(LANG_NAMES.get(b.get("lang", "it"), "Italiano"))),
     ])
     message = escape(b["message"]).replace("\n", "<br>") if b["message"] else "<em>Nessun messaggio</em>"
     mail_href = f"mailto:{quote(b['email'])}?subject={quote('Preventivo Villa Birds')}"

@@ -5,6 +5,7 @@ import uuid
 from contextlib import suppress
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from typing import Literal
 
 from dotenv import load_dotenv
 from fastapi import APIRouter, BackgroundTasks, FastAPI, HTTPException
@@ -78,6 +79,7 @@ class BookingCreate(AvailabilityRequest):
     children_count: int = Field(0, ge=0, le=MAX_GUESTS)
     with_dogs: bool = False
     message: str = Field("", max_length=2000)
+    lang: Literal["it", "en", "de", "es", "fr"] = "it"
 
 
 class Booking(BaseModel):
@@ -93,6 +95,7 @@ class Booking(BaseModel):
     email: str
     phone: str
     message: str = ""
+    lang: str = "it"
     status: str = "richiesta"  # richiesta | confermata (il prezzo lo indica il proprietario)
     created_at: str = Field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
 
@@ -123,7 +126,7 @@ async def create_booking(req: BookingCreate, background: BackgroundTasks):
         check_in=req.check_in.isoformat(), check_out=req.check_out.isoformat(), nights=nights,
         guests=req.guests, with_children=req.with_children,
         children_count=req.children_count if req.with_children else 0, with_dogs=req.with_dogs,
-        name=req.name, email=req.email, phone=req.phone, message=req.message,
+        name=req.name, email=req.email, phone=req.phone, message=req.message, lang=req.lang,
     )
     await db.bookings.insert_one(booking.model_dump())
     background.add_task(notify_owner_new_request, booking.model_dump())
