@@ -7,7 +7,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from dotenv import load_dotenv
-from fastapi import APIRouter, FastAPI, HTTPException
+from fastapi import APIRouter, BackgroundTasks, FastAPI, HTTPException
 from motor.motor_asyncio import AsyncIOMotorClient
 from pydantic import BaseModel, EmailStr, Field
 from pymongo import ASCENDING, DESCENDING, IndexModel
@@ -15,6 +15,8 @@ from starlette.middleware.cors import CORSMiddleware
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / ".env")
+
+from email_notify import notify_owner_new_request  # noqa: E402  (needs env loaded)
 
 client = AsyncIOMotorClient(os.environ["MONGO_URL"])
 db = client[os.environ["DB_NAME"]]
@@ -113,7 +115,7 @@ async def check_availability(req: AvailabilityRequest):
 
 
 @api.post("/bookings")
-async def create_booking(req: BookingCreate):
+async def create_booking(req: BookingCreate, background: BackgroundTasks):
     nights = validate_dates(req.check_in, req.check_out)
     if not await is_available(req.check_in, req.check_out):
         raise HTTPException(409, "Le date scelte non sono più disponibili.")
@@ -124,6 +126,7 @@ async def create_booking(req: BookingCreate):
         name=req.name, email=req.email, phone=req.phone, message=req.message,
     )
     await db.bookings.insert_one(booking.model_dump())
+    background.add_task(notify_owner_new_request, booking.model_dump())
     return {"booking_id": booking.id, "status": booking.status}
 
 

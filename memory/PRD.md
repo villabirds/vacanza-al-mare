@@ -23,10 +23,14 @@
 - New sections: "Cosa trovi in casa" (letti, cortesia, cucina, comfort, bambini, svago, su richiesta bici/SUP, sicurezza), "Tutto compreso" (tranne tassa di soggiorno 1€/persona/giorno max 14 gg, contanti all'arrivo; bambini ≤10 anni non pagano), "Spiagge da visitare" (10), posizione centrale (300 m servizi)
 - Email villabirdscostarei@gmail.com, CIN as text in house section + footer, only main logo (CIN logo files deleted)
 
+## Update 2026-11 (round 3)
+- Owner email alert on every request: backend/email_notify.py (Emergent managed email, from_name "Villa Birds", to OWNER_EMAIL=villabirdscostarei@gmail.com), sent as BackgroundTask, never blocks the request; includes WhatsApp/email/call reply buttons
+- Automatic WhatsApp alert NOT built: needs external service (Twilio WhatsApp or Meta WhatsApp Cloud API). Guest-side "Invia su WhatsApp" button kept
+
 ## Placeholders still needed
 - Check-in/out hours, guest reviews
 
 ## Backlog
-- P0: owner notification of requests (email) / private requests page
+- P0: private requests page; automatic WhatsApp alert (needs Twilio/Meta credentials)
 - P1: real reviews, English version, online payments (later, on request)
 - P2: blocked-dates admin, availability sync with Booking/Airbnb calendars
