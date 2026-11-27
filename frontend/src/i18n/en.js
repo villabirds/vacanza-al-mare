@@ -1,10 +1,10 @@
 const en = {
-  meta: { title: "Villa Birds · Villa just steps from the beautiful beach of Costa Rei, Sardinia" },
+  meta: { title: "Villa Birds · Your seaside villa in southern Sardinia – Costa Rei" },
   langName: "English",
   nav: { casa: "House", dotazioni: "Amenities", incluso: "Included", spiagge: "Beaches", faq: "FAQ", cta: "Get a quote", tagline: "Costa Rei · Sardinia", language: "Language" },
   hero: {
     eyebrow: "Villa Birds · Costa Rei, Sardinia",
-    lines: ["Villa just steps", "from the beautiful beach", "of Costa Rei"],
+    lines: ["Your seaside villa", "in southern", "Sardinia"],
     sub: "A well-kept, clean house, a garden with a grassy lawn, the beach just steps away. Everything included in the price, except the tourist tax.",
   },
   marqueeLabel: "Highlights",

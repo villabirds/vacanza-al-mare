@@ -35,7 +35,7 @@
 - Request form: one age select (0–17, "meno di 1 anno") per child, required when "con bambini"; stored as `children_ages`; shown in owner email ("Bambini: Sì, 2 (età: 3 anni, 12 anni)") and in the prefilled WhatsApp text, in all 5 languages
 
 ## Update 2026-11 (round 6)
-- Hero title now "Villa a due passi dalla splendida spiaggia di Costa Rei" (+EN/DE/ES/FR), smaller hero font; page title/og/meta/JSON-LD updated
+- Hero title now "La tua villa al mare nel sud Sardegna" (EN "Your seaside villa in southern Sardinia", DE "Ihre Villa am Meer im Süden Sardiniens", ES "Tu villa junto al mar en el sur de Cerdeña", FR "Votre villa en bord de mer dans le sud de la Sardaigne"); page title/og:title updated (localized document.title)
 - "erba vera" → "Giardino con prato erboso" everywhere (all languages); big garden word "Prato."/Lawn./Rasen./Césped./Pelouse.
 - Added: veranda text "Veranda per consumare i pasti, luminosa e con la giusta privacy", motorbike indoor secure parking, stendino + vasca, smart TV also in bedroom (all languages)
 

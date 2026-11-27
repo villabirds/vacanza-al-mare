@@ -1,10 +1,10 @@
 const de = {
-  meta: { title: "Villa Birds · Villa nur wenige Schritte vom traumhaften Strand von Costa Rei, Sardinien" },
+  meta: { title: "Villa Birds · Ihre Villa am Meer im Süden Sardiniens – Costa Rei" },
   langName: "Deutsch",
   nav: { casa: "Haus", dotazioni: "Ausstattung", incluso: "Inklusive", spiagge: "Strände", faq: "FAQ", cta: "Angebot", tagline: "Costa Rei · Sardinien", language: "Sprache" },
   hero: {
     eyebrow: "Villa Birds · Costa Rei, Sardinien",
-    lines: ["Villa nur wenige Schritte", "vom traumhaften Strand", "von Costa Rei"],
+    lines: ["Ihre Villa am Meer", "im Süden", "Sardiniens"],
     sub: "Gepflegtes, sauberes Haus, Garten mit Rasenfläche, der Strand nur wenige Schritte entfernt. Alles im Preis inbegriffen, außer der Kurtaxe.",
   },
   marqueeLabel: "Vorteile",

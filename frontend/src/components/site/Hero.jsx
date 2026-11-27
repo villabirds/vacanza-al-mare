@@ -8,7 +8,7 @@ export const Hero = () => {
     <div className="max-w-7xl mx-auto px-6 py-16 grid lg:grid-cols-12 gap-12 items-center w-full">
       <div className="lg:col-span-7 min-w-0">
         <p className="lbl fade f1 text-lawn font-bold mb-6">{t.hero.eyebrow}</p>
-        <h1 className="disp break-words" style={{ fontSize: "clamp(40px,4.6vw,84px)" }} data-testid="hero-title">
+        <h1 className="disp break-words" style={{ fontSize: "clamp(44px,5.4vw,100px)" }} data-testid="hero-title">
           <span className="ln" key={`${t.langName}-1`}><span>{t.hero.lines[0]}</span></span>
           <span className="ln" key={`${t.langName}-2`}><span>{t.hero.lines[1]}</span></span>
           <span className="ln" key={`${t.langName}-3`}><span className="text-lawn">{t.hero.lines[2]}</span></span>

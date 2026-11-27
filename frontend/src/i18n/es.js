@@ -1,10 +1,10 @@
 const es = {
-  meta: { title: "Villa Birds · Villa a dos pasos de la espléndida playa de Costa Rei, Cerdeña" },
+  meta: { title: "Villa Birds · Tu villa junto al mar en el sur de Cerdeña – Costa Rei" },
   langName: "Español",
   nav: { casa: "Casa", dotazioni: "Equipamiento", incluso: "Incluido", spiagge: "Playas", faq: "FAQ", cta: "Presupuesto", tagline: "Costa Rei · Cerdeña", language: "Idioma" },
   hero: {
     eyebrow: "Villa Birds · Costa Rei, Cerdeña",
-    lines: ["Villa a dos pasos", "de la espléndida playa", "de Costa Rei"],
+    lines: ["Tu villa junto al mar", "en el sur", "de Cerdeña"],
     sub: "Casa cuidada y limpia, jardín con césped, la playa a dos pasos. Todo incluido en el precio, excepto la tasa turística.",
   },
   marqueeLabel: "Ventajas",

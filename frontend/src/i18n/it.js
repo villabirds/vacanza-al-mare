@@ -1,10 +1,10 @@
 const it = {
-  meta: { title: "Villa Birds · Villa a due passi dalla splendida spiaggia di Costa Rei, Sardegna" },
+  meta: { title: "Villa Birds · La tua villa al mare nel sud Sardegna – Costa Rei" },
   langName: "Italiano",
   nav: { casa: "Casa", dotazioni: "Dotazioni", incluso: "Incluso", spiagge: "Spiagge", faq: "FAQ", cta: "Preventivo", tagline: "Costa Rei · Sardegna", language: "Lingua" },
   hero: {
     eyebrow: "Villa Birds · Costa Rei, Sardegna",
-    lines: ["Villa a due passi", "dalla splendida spiaggia", "di Costa Rei"],
+    lines: ["La tua villa", "al mare nel", "sud Sardegna"],
     sub: "Casa curata e pulita, giardino con prato erboso, spiaggia a due passi. Tutto compreso nel prezzo, tranne la tassa di soggiorno.",
   },
   marqueeLabel: "Vantaggi",

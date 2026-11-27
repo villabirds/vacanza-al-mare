@@ -1,10 +1,10 @@
 const fr = {
-  meta: { title: "Villa Birds · Villa à deux pas de la splendide plage de Costa Rei, Sardaigne" },
+  meta: { title: "Villa Birds · Votre villa en bord de mer dans le sud de la Sardaigne – Costa Rei" },
   langName: "Français",
   nav: { casa: "Maison", dotazioni: "Équipements", incluso: "Inclus", spiagge: "Plages", faq: "FAQ", cta: "Devis", tagline: "Costa Rei · Sardaigne", language: "Langue" },
   hero: {
     eyebrow: "Villa Birds · Costa Rei, Sardaigne",
-    lines: ["Villa à deux pas", "de la splendide plage", "de Costa Rei"],
+    lines: ["Votre villa en bord de mer", "dans le sud", "de la Sardaigne"],
     sub: "Maison soignée et propre, jardin avec pelouse, la plage à deux pas. Tout compris dans le prix, sauf la taxe de séjour.",
   },
   marqueeLabel: "Atouts",
