@@ -42,6 +42,10 @@
 ## Update 2026-11 (round 7) – Recensioni
 - Section "Recensioni degli ospiti" (#recensioni, nav link) with 4 real reviews from owner (frontend/src/lib/reviews.js: Andrea UK 09/2026, Ingo S. DE 06/2026, Adam PL, Gianfranco IT 08/2025), all 10/10, original text + faithful translations in 5 languages, "Mostra originale/traduzione" toggle; summary 10/10 with category scores computed only from provided scores; no platform named, no surnames
 
+## Update 2026-11 (round 8)
+- New highlighted section "Allenamento all'aperto" (#allenamento, Training.jsx, coral box) after Garden: sbarre con parallele, parallele medie e basse, anelli, alcuni pesi, step, materassino; CrossFit/calisthenics/allenamento funzionale; marquee item added; Sport card + amenities updated (5 languages)
+- Sea/position box: market e discount di passaggio verso la spiaggia, valigia termica rigida + borse frigo, mezzi pubblici a ~250 m; cool box added to amenities "Mare e svago"
+
 ## Placeholders still needed
 - Check-in/out hours
 

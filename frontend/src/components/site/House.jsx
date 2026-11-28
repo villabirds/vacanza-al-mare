@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ChevronLeft, ChevronRight, Expand } from "lucide-react";
+import { ChevronLeft, ChevronRight, Expand, ShoppingBasket, Snowflake, Bus } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { GALLERY, IMAGES, SITE } from "@/lib/site";
 import { Reveal } from "@/components/site/Reveal";
@@ -106,6 +106,11 @@ export const Sea = () => {
             {t.sea.places.map((p) => (
               <li key={p} className="rounded-full bg-mist px-3 py-1">{p}</li>
             ))}
+          </ul>
+          <ul className="mt-5 space-y-3 text-[15px] leading-snug" data-testid="sea-nearby">
+            <li className="flex gap-3"><ShoppingBasket className="h-5 w-5 text-lawn shrink-0" />{t.sea.shops}</li>
+            <li className="flex gap-3"><Snowflake className="h-5 w-5 text-lawn shrink-0" />{t.sea.coolers}</li>
+            <li className="flex gap-3"><Bus className="h-5 w-5 text-lawn shrink-0" />{t.sea.transport}</li>
           </ul>
         </div>
       </Reveal>

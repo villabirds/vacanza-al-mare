@@ -8,6 +8,7 @@ import { Services } from "@/components/site/Services";
 import { Included } from "@/components/site/Included";
 import { Amenities } from "@/components/site/Amenities";
 import { Beaches } from "@/components/site/Beaches";
+import { Training } from "@/components/site/Training";
 import { Steps } from "@/components/site/Steps";
 import { Reviews } from "@/components/site/Reviews";
 import { Faq, ContactCta, Footer, WhatsAppFloat } from "@/components/site/Faq";
@@ -21,6 +22,7 @@ const Home = () => (
     <PhotoBand />
     <House />
     <Garden />
+    <Training />
     <Sea />
     <Beaches />
     <Services />
