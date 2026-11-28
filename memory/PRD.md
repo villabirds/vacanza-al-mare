@@ -44,6 +44,7 @@
 
 ## Update 2026-11 (round 8)
 - New highlighted section "Allenamento all'aperto" (#allenamento, Training.jsx, coral box) after Garden: sbarre con parallele, parallele medie e basse, anelli, alcuni pesi, step, materassino; CrossFit/calisthenics/allenamento funzionale; marquee item added; Sport card + amenities updated (5 languages)
+- Amenities Comfort: phon, ferro e asse da stiro (5 languages)
 - Sea/position box: market e discount di passaggio verso la spiaggia, valigia termica rigida + borse frigo, mezzi pubblici a ~250 m; cool box added to amenities "Mare e svago"
 
 ## Placeholders still needed
