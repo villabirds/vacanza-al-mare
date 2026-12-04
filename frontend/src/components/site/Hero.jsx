@@ -1,4 +1,3 @@
-import { BookingPanel } from "@/components/site/BookingPanel";
 import { useLang } from "@/i18n";
 
 export const Hero = () => {
@@ -19,7 +18,7 @@ export const Hero = () => {
       </div>
       <div className="lg:col-span-5 relative">
         <div className="gr absolute -inset-6 rounded-[32px] bg-sage" aria-hidden="true" />
-        <div className="float"><BookingPanel /></div>
+        <div className="float"><img src="/images/esterno-giorno.jpg" alt={t.gallery[0]} className="relative w-full aspect-[4/5] object-cover rounded-[28px] shadow-xl" data-testid="hero-photo" /></div>
       </div>
     </div>
   </header>

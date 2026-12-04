@@ -27,7 +27,7 @@ export const Nav = () => {
       </div>
       <div className="flex items-center gap-2 sm:gap-3">
       <LanguageSwitcher />
-      <a href="#top" className="hidden sm:inline-block rounded-xl bg-coral text-ink px-5 py-2 text-sm font-bold hover:bg-ink hover:text-linen transition-colors" data-testid="nav-prenota-button">
+      <a href="#prenota" className="hidden sm:inline-block rounded-xl bg-coral text-ink px-5 py-2 text-sm font-bold hover:bg-ink hover:text-linen transition-colors" data-testid="nav-prenota-button">
         {t.nav.cta}
       </a>
       </div>
