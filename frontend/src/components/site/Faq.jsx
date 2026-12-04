@@ -31,10 +31,9 @@ export const ContactCta = () => {
       <p className="mt-6 text-lg font-semibold">{t.contact.sub1}</p>
       <p className="mt-6 text-lg">{t.contact.sub2}</p>
       <div className="mt-12 flex flex-wrap justify-center gap-4">
-        <a href="#top" className="rounded-2xl bg-ink text-linen px-8 py-4 font-bold hover:bg-lawn transition-colors" data-testid="cta-check-availability">{t.contact.cta}</a>
         <a href={whatsappLink(t.wa.default)} target="_blank" rel="noopener noreferrer" className={btn} data-testid="cta-whatsapp"><MessageCircle className="h-5 w-5" />WhatsApp</a>
-        <a href={SITE.phoneHref} className={btn} data-testid="cta-call"><Phone className="h-5 w-5" />{t.contact.call}</a>
         <a href={mailLink(t.wa.mailSubject)} className={btn} data-testid="cta-email"><Mail className="h-5 w-5" />Email</a>
+        <a href={SITE.phoneHref} className={btn} data-testid="cta-call"><Phone className="h-5 w-5" />{t.contact.call}</a>
       </div>
     </div>
   </section>

@@ -31,7 +31,7 @@ export const Included = () => {
             <p className="disp text-4xl mt-4">{t.included.priceTitle}</p>
             <p className="mt-3 leading-relaxed">{t.included.priceText}</p>
           </div>
-          <a href="#top" className="mt-6 inline-flex items-center justify-center gap-2 rounded-2xl bg-coral text-ink py-3 font-bold hover:bg-ink hover:text-linen transition-colors" data-testid="included-quote-button">{t.included.cta} <ArrowUpRight className="h-4 w-4" /></a>
+          <a href="#prenota" className="mt-6 inline-flex items-center justify-center gap-2 rounded-2xl bg-coral text-ink py-3 font-bold hover:bg-ink hover:text-linen transition-colors" data-testid="included-quote-button">{t.included.cta} <ArrowUpRight className="h-4 w-4" /></a>
         </Reveal>
       </div>
     </div>
