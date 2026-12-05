@@ -18,7 +18,7 @@ const es = {
     lightbox: "Fotos de Villa Birds", prev: "Foto anterior", next: "Foto siguiente",
   },
   gallery: [
-    "Villa Birds, la casa amarilla y roja con porche y césped", "Desayuno en el porche", "Porche con mesa de comedor", "Zona de comedor",
+    "Villa Birds, la casa amarilla y roja con porche y césped", "Logotipo de Villa Birds Costa Rei", "Desayuno en el porche", "Salón de Villa Birds Costa Rei", "Porche con mesa de comedor", "Zona de comedor",
     "Cocina equipada", "Dormitorio doble", "Dormitorio doble con sábanas burdeos", "Dormitorio con cuna", "Dormitorio doble",
     "Dormitorio con dos camas individuales", "Baño", "Barbacoa de obra", "La casa vista desde el jardín", "Villa Birds por la noche",
     "Porche iluminado por la noche", "Sendero iluminado en el jardín",

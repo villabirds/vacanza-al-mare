@@ -18,7 +18,7 @@ const en = {
     lightbox: "Photos of Villa Birds", prev: "Previous photo", next: "Next photo",
   },
   gallery: [
-    "Villa Birds, the yellow and red house with veranda and lawn", "Breakfast on the veranda", "Veranda with dining table", "Dining area",
+    "Villa Birds, the yellow and red house with veranda and lawn", "Villa Birds Costa Rei logo", "Breakfast on the veranda", "Living room of Villa Birds Costa Rei", "Veranda with dining table", "Dining area",
     "Equipped kitchen", "Double bedroom", "Double bedroom with burgundy sheets", "Bedroom with cot", "Double bedroom",
     "Bedroom with two single beds", "Bathroom", "Masonry barbecue", "The house seen from the garden", "Villa Birds in the evening",
     "Veranda lit up in the evening", "Lit garden path",

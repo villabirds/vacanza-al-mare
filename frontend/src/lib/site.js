@@ -36,7 +36,9 @@ export const IMAGES = {
 // Galleria completa (ordine di visualizzazione; didascalie tradotte in i18n/*.js -> gallery)
 export const GALLERY = [
   "esterno-giorno",
+  "logo-villa-birds-costa-rei",
   "veranda-colazione",
+  "salone",
   "veranda-tavolo",
   "zona-pranzo",
   "cucina",
