@@ -12,6 +12,7 @@ import { Training } from "@/components/site/Training";
 import { Steps } from "@/components/site/Steps";
 import { Reviews } from "@/components/site/Reviews";
 import { Faq, ContactCta, Footer, WhatsAppFloat } from "@/components/site/Faq";
+import { ShareButton } from "@/components/site/ShareButton";
 import { LangProvider } from "@/i18n";
 
 const Home = () => (
@@ -34,6 +35,7 @@ const Home = () => (
     <ContactCta />
     <Footer />
     <WhatsAppFloat />
+    <ShareButton />
   </div>
 );
 
