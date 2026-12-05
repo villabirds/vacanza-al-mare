@@ -18,7 +18,7 @@ const fr = {
     lightbox: "Photos de Villa Birds", prev: "Photo précédente", next: "Photo suivante",
   },
   gallery: [
-    "Villa Birds, la maison jaune et rouge avec véranda et pelouse", "Petit-déjeuner sous la véranda", "Véranda avec table à manger", "Coin repas",
+    "Villa Birds, la maison jaune et rouge avec véranda et pelouse", "Logo de Villa Birds Costa Rei", "Petit-déjeuner sous la véranda", "Salon de Villa Birds Costa Rei", "Véranda avec table à manger", "Coin repas",
     "Cuisine équipée", "Chambre double", "Chambre double aux draps bordeaux", "Chambre avec lit bébé", "Chambre double",
     "Chambre avec deux lits simples", "Salle de bain", "Barbecue en maçonnerie", "La maison vue du jardin", "Villa Birds le soir",
     "Véranda éclairée le soir", "Allée éclairée dans le jardin",
