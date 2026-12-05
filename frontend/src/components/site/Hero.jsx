@@ -18,7 +18,7 @@ export const Hero = () => {
       </div>
       <div className="lg:col-span-5 relative">
         <div className="gr absolute -inset-6 rounded-[32px] bg-sage" aria-hidden="true" />
-        <div className="float"><img src="/images/esterno-giorno.jpg" alt={t.gallery[0]} className="relative w-full aspect-[4/5] object-cover rounded-[28px] shadow-xl" data-testid="hero-photo" /></div>
+        <div className="float"><img src="/images/villa-birds-principale.jpg" alt={t.gallery[0]} width="1672" height="941" fetchPriority="high" className="relative w-full aspect-[4/3] object-cover object-[45%_50%] rounded-[28px] shadow-xl" data-testid="hero-photo" /></div>
       </div>
     </div>
   </header>
