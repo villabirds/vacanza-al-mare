@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-const SHARE_URL = "https://villabirds.it";
+const SHARE_URL = "https://villabirds.it/";
 const SHARE_TEXT = "Guarda questa casa a Costa Rei: Villa Birds";
 
 // Telefono/tablet: schermo touch o user agent mobile, e Web Share API disponibile.
