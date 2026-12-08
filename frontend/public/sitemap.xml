@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://villabirds.it/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://villabirds.it/images/villa-birds-principale.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/esterno-giorno.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/veranda-colazione.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/salone.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/veranda-tavolo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/zona-pranzo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/cucina.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/camera-matrimoniale.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/camera-bordeaux.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/camera-culla.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/camera-matrimoniale-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/camera-doppia.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/bagno.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/barbecue.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/esterno-giardino.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/esterno-notte.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/veranda-notte.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/vialetto-notte.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/giardino-prato.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/spiaggia-costa-rei.jpg</image:loc></image:image>
+    <image:image><image:loc>https://villabirds.it/images/mare-scogli.jpg</image:loc></image:image>
+  </url>
+</urlset>

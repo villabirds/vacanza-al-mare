@@ -1,0 +1,6 @@
+# robots.txt per https://villabirds.it
+User-agent: *
+Allow: /
+
+Host: villabirds.it
+Sitemap: https://villabirds.it/sitemap.xml
