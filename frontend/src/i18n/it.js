@@ -5,7 +5,7 @@ const it = {
   hero: {
     eyebrow: "Villa Birds · Costa Rei, Sardegna",
     lines: ["La tua villa", "al mare nel", "sud Sardegna"],
-    sub: "Casa curata e pulita, giardino con prato erboso, spiaggia a due passi. Tutto compreso nel prezzo, tranne la tassa di soggiorno.",
+    sub: "Casa curata e pulita, giardino con prato erboso, spiaggia a due passi. Tutto per trascorrere una vacanza indimenticabile a Costa Rei con il suo mare turchese ineguagliabile",
   },
   marqueeLabel: "Vantaggi",
   marquee: ["Costa Rei, Sardegna", "Spiaggia a due passi", "Giardino con prato erboso", "Attrezzi per allenarsi all'aperto", "Tutto compreso", "Bambini fino a 10 anni gratis", "Ospiti che tornano ogni estate", "Parcheggio gratuito"],
